@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="316" viewBox="0 0 548 316" fill="none">
+  <defs>
+    <linearGradient id="bg-kownload-dark" x1="0" y1="0" x2="0" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141B24"/>
+      <stop offset="100%" stop-color="#0E131B"/>
+    </linearGradient>
+    <radialGradient id="glow-kownload-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 20) rotate(18) scale(317 246)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-kownload-dark" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-kownload-dark">
+      <rect width="548" height="316" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-kownload-dark)">
+    <rect width="548" height="316" fill="url(#bg-kownload-dark)"/>
+    <rect width="548" height="316" fill="url(#glow-kownload-dark)"/>
+    
+    <rect x="22" y="22" width="504" height="150" rx="12" fill="#0A0E14" stroke="#1E2937" stroke-width="1"/>
+    <rect x="36" y="34" width="24" height="22" rx="5" fill="#111822" stroke="#243040" stroke-width="1"/>
+    <text x="48" y="49" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#F3F6FA">⌃</text>
+    <rect x="64" y="34" width="24" height="22" rx="5" fill="#111822" stroke="#243040" stroke-width="1"/>
+    <text x="76" y="49" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#F3F6FA">⌥</text>
+    <rect x="92" y="34" width="24" height="22" rx="5" fill="#181C36" stroke="#30386B" stroke-width="1"/>
+    <text x="104" y="49" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#818CF8">D</text>
+    <text x="128" y="49" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA9BE">直链 · 磁力 · 网页媒体 · 网盘</text>
+    <rect x="434" y="34" width="76" height="22" rx="11.0" fill="#181C36" stroke="#30386B" stroke-width="1"/><text x="472.0" y="48.74" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#818CF8">MENUBAR</text>
+
+    <rect x="36" y="68" width="474" height="42" rx="8" fill="#111822" stroke="#243040" stroke-width="1"/>
+    <text x="48" y="85" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F3F6FA">Keynote_4K_HDR.mp4</text>
+    <text x="498" y="85" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#818CF8">yt-dlp · 24.8 MB/s</text>
+    <rect x="48" y="95" width="450" height="6" rx="3" fill="#17212E"/>
+    <rect x="48" y="95" width="352" height="6" rx="3" fill="#818CF8"/>
+
+    <rect x="36" y="118" width="474" height="42" rx="8" fill="#111822" stroke="#243040" stroke-width="1"/>
+    <text x="48" y="135" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F3F6FA">OpenDataset_v4.torrent</text>
+    <text x="498" y="135" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#34D399">磁力补源 · 已核对</text>
+    <rect x="48" y="145" width="450" height="6" rx="3" fill="#17212E"/>
+    <rect x="48" y="145" width="450" height="6" rx="3" fill="#34D399" opacity="0.85"/>
+
+    <text x="24" y="210" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#F3F6FA">Kownload</text>
+    <rect x="138" y="192" width="58" height="22" rx="11.0" fill="#181C36" stroke="#30386B" stroke-width="1"/><text x="167.0" y="206.74" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#818CF8">v2.0.7</text>
+    <text x="524" y="208" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" text-anchor="end" fill="#6D7E96">PINNED  ↗</text>
+    <text x="24" y="241" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9AA9BE">键盘优先的 macOS 菜单栏下载器，所有下载入口收在一处。</text>
+    <text x="24" y="263" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9AA9BE">支持直链、磁力补源与断线恢复、网页画质音轨挑选及网盘批量核对。</text>
+    <text x="24" y="294" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#6D7E96">Go · Flutter · AppKit · yt-dlp</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="546.5" height="314.5" rx="17.25" stroke="#243040" stroke-width="1.5"/>
+  <line x1="22" y1="1.2" x2="526" y2="1.2" stroke="url(#shine-kownload-dark)" stroke-width="1"/>
+</svg>

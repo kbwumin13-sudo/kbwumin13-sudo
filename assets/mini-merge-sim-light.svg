@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="154" viewBox="0 0 548 154" fill="none">
+  <defs>
+    <linearGradient id="bg-mini-merge-sim-light" x1="0" y1="0" x2="0" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="glow-mini-merge-sim-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 14) rotate(18) scale(317 120)">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-mini-merge-sim-light" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-mini-merge-sim-light">
+      <rect width="548" height="154" rx="15"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-mini-merge-sim-light)">
+    <rect width="548" height="154" fill="url(#bg-mini-merge-sim-light)"/>
+    <rect width="548" height="154" fill="url(#glow-mini-merge-sim-light)"/>
+    
+    <circle cx="26" cy="30" r="4" fill="#D97706"/>
+    <text x="38" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D97706" letter-spacing="1.2">HEADLESS SIMULATOR</text>
+    <text x="526" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" text-anchor="end" fill="#64748B">↗</text>
+
+    <text x="22" y="64" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">merge-game-newbie-simulator</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">配置驱动的合成类游戏新手引导无头模拟器，</text>
+    <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">用于批量验证前期成长节奏、资源曲线与路径流转。</text>
+
+    <rect x="22" y="116" width="116" height="20" rx="10.0" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/><text x="80.0" y="129.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle" fill="#D97706">Python · 模拟仿真</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="546.5" height="152.5" rx="14.25" stroke="#DCE4EE" stroke-width="1.5"/>
+  <line x1="22" y1="1.2" x2="526" y2="1.2" stroke="url(#shine-mini-merge-sim-light)" stroke-width="1"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="154" viewBox="0 0 548 154" fill="none">
+  <defs>
+    <linearGradient id="bg-mini-yibidaodi-dark" x1="0" y1="0" x2="0" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141B24"/>
+      <stop offset="100%" stop-color="#0E131B"/>
+    </linearGradient>
+    <radialGradient id="glow-mini-yibidaodi-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 14) rotate(18) scale(317 120)">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-mini-yibidaodi-dark" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-mini-yibidaodi-dark">
+      <rect width="548" height="154" rx="15"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-mini-yibidaodi-dark)">
+    <rect width="548" height="154" fill="url(#bg-mini-yibidaodi-dark)"/>
+    <rect width="548" height="154" fill="url(#glow-mini-yibidaodi-dark)"/>
+    
+    <circle cx="26" cy="30" r="4" fill="#FB7185"/>
+    <text x="38" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FB7185" letter-spacing="1.2">INDIE GAME · GODOT</text>
+    <text x="526" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" text-anchor="end" fill="#6D7E96">↗</text>
+
+    <text x="22" y="64" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F3F6FA">一币到底 · yi-bi-dao-di-godot</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA9BE">像素风投币消除游戏，核心盘面模拟与画面渲染解耦，</text>
+    <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA9BE">支持连锁计分复盘与自动化关卡平衡测试。</text>
+
+    <rect x="22" y="116" width="126" height="20" rx="10.0" fill="#2E141B" stroke="#5E2534" stroke-width="1"/><text x="85.0" y="129.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle" fill="#FB7185">GDScript · 独立游戏</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="546.5" height="152.5" rx="14.25" stroke="#243040" stroke-width="1.5"/>
+  <line x1="22" y1="1.2" x2="526" y2="1.2" stroke="url(#shine-mini-yibidaodi-dark)" stroke-width="1"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="316" viewBox="0 0 548 316" fill="none">
+  <defs>
+    <linearGradient id="bg-wumi-dark" x1="0" y1="0" x2="0" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141B24"/>
+      <stop offset="100%" stop-color="#0E131B"/>
+    </linearGradient>
+    <radialGradient id="glow-wumi-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 20) rotate(18) scale(317 246)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-wumi-dark" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-wumi-dark">
+      <rect width="548" height="316" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-wumi-dark)">
+    <rect width="548" height="316" fill="url(#bg-wumi-dark)"/>
+    <rect width="548" height="316" fill="url(#glow-wumi-dark)"/>
+    
+    <rect x="22" y="22" width="504" height="150" rx="12" fill="#0A0E14" stroke="#1E2937" stroke-width="1"/>
+    <line x1="22" y1="50" x2="526" y2="50" stroke="#1E2937" stroke-width="1"/>
+    <circle cx="38" cy="36" r="4" fill="#F87171" opacity="0.85"/>
+    <circle cx="52" cy="36" r="4" fill="#FBBF24" opacity="0.85"/>
+    <circle cx="66" cy="36" r="4" fill="#34D399" opacity="0.85"/>
+    <rect x="84" y="28" width="112" height="22" rx="6" fill="#111822" stroke="#243040" stroke-width="1"/>
+    <text x="140" y="42.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="#F3F6FA">项目 · 交付清单</text>
+    <text x="242" y="42.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#6D7E96">iCloud Drive</text>
+    <rect x="382" y="29" width="132" height="20" rx="10" fill="#0E2333" stroke="#1C4663" stroke-width="1"/>
+    <circle cx="395" cy="39" r="3.2" fill="#38BDF8"/>
+    <text x="454" y="42.5" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle" fill="#38BDF8">Codex · AGY 同步</text>
+
+    <line x1="126" y1="50" x2="126" y2="172" stroke="#1E2937" stroke-width="1"/>
+    <rect x="32" y="60" width="84" height="22" rx="6" fill="#0E2333"/>
+    <text x="42" y="75" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">● 项目空间</text>
+    <text x="42" y="100" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6D7E96">○ 智能文件夹</text>
+    <text x="42" y="122" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6D7E96">○ 交付收集箱</text>
+    <text x="42" y="144" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6D7E96">○ 最近修改</text>
+
+    <line x1="326" y1="50" x2="326" y2="172" stroke="#1E2937" stroke-width="1"/>
+    <text x="140" y="72" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#6D7E96">PANE A · SOURCE</text>
+    <rect x="138" y="80" width="176" height="24" rx="5" fill="#111822" stroke="#243040" stroke-width="0.9"/>
+    <text x="148" y="95.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#F3F6FA">draft_v3_figs/</text>
+    <text x="148" y="120" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9AA9BE">experiment_tables.csv</text>
+    <text x="148" y="142" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9AA9BE">release_notes.md</text>
+
+    <text x="340" y="72" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#6D7E96">PANE B · DELIVER</text>
+    <rect x="338" y="80" width="174" height="24" rx="5" fill="#0E2333" stroke="#1C4663" stroke-width="0.9"/>
+    <text x="348" y="95.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">✓ final_bundle.zip</text>
+    <text x="348" y="120" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9AA9BE">内置觅迹 1.5 全文筛选</text>
+    <text x="348" y="142" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6D7E96">双窗格联动对比 · 快捷预览</text>
+
+    <text x="24" y="210" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#F3F6FA">Wumi</text>
+    <rect x="98" y="192" width="58" height="22" rx="11.0" fill="#0E2333" stroke="#1C4663" stroke-width="1"/><text x="127.0" y="206.74" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#38BDF8">v1.6.0</text>
+    <text x="524" y="208" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" text-anchor="end" fill="#6D7E96">PINNED  ↗</text>
+    <text x="24" y="241" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9AA9BE">把分散的目录存成项目，跨文件夹收集要交付的文件。</text>
+    <text x="24" y="263" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9AA9BE">多栏与双窗格、标签页、内置觅迹 1.5 搜索，并在菜单栏跟进 Agent 任务。</text>
+    <text x="24" y="294" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#6D7E96">Swift · AppKit · SwiftUI · iCloud</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="546.5" height="314.5" rx="17.25" stroke="#243040" stroke-width="1.5"/>
+  <line x1="22" y1="1.2" x2="526" y2="1.2" stroke="url(#shine-wumi-dark)" stroke-width="1"/>
+</svg>

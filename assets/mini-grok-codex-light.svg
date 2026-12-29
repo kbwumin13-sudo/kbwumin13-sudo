@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="164" viewBox="0 0 362 164" fill="none">
+  <defs>
+    <linearGradient id="bg-mini-grok-codex-light" x1="0" y1="0" x2="0" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="glow-mini-grok-codex-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 14) rotate(18) scale(209 127)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-mini-grok-codex-light" x1="0" y1="0" x2="362" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-mini-grok-codex-light">
+      <rect width="362" height="164" rx="15"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-mini-grok-codex-light)">
+    <rect width="362" height="164" fill="url(#bg-mini-grok-codex-light)"/>
+    <rect width="362" height="164" fill="url(#glow-mini-grok-codex-light)"/>
+    
+    <circle cx="26" cy="30" r="4" fill="#7C3AED"/>
+    <text x="38" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7C3AED" letter-spacing="1.2">GROK PLUGIN</text>
+    <text x="340" y="34" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" text-anchor="end" fill="#64748B">↗</text>
+
+    <text x="22" y="64" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">grok-codex</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Grok 侧插件，在 Grok Build 中反向调用</text>
+    <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Codex，含逆向工作流与双向协同适配。</text>
+
+    <rect x="22" y="126" width="80" height="20" rx="10.0" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/><text x="62.0" y="139.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle" fill="#7C3AED">JavaScript</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="360.5" height="162.5" rx="14.25" stroke="#DCE4EE" stroke-width="1.5"/>
+  <line x1="22" y1="1.2" x2="340" y2="1.2" stroke="url(#shine-mini-grok-codex-light)" stroke-width="1"/>
+</svg>
